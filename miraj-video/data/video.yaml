@@ -1,5 +1,5 @@
 # Single source for text, colours and timings. Everything else is generated from this file.
-settings: {width: 1920, height: 1080, fps: 30, lufs: -16, lead: 0.8, tail: 2.1, max_seconds: 1200, language: en, voice: bm_george, speed: 0.88}
+settings: {width: 1920, height: 1080, fps: 30, lufs: -16, lead: 0.8, tail: 2.1, max_seconds: 1200, language: en, subtitles: [en, bn], voice: bm_george, speed: 0.88}
 colors: {night: "#0b1433", night2: "#13214d", gold: "#d9b25f", teal: "#3fb6ae", text: "#f4efe2"}
 fonts: {urdu: Noto Nastaliq Urdu, arabic: Amiri, latin: Inter, honorific: Scheherazade New, quran: Amiri Quran}
 verses:
@@ -15,10 +15,22 @@ parts:
   title: One night
   scenes:
   - say: "In the name of Allah. This is the story of a single night. From Makkah to Jerusalem, and from there beyond the seven heavens."
+    subs:
+    - ["In the name of Allah.", "আল্লাহর নামে।"]
+    - ["This is the story of a single night.", "এটি একটি মাত্র রাতের কাহিনি।"]
+    - ["From Makkah to Jerusalem,", "মক্কা থেকে জেরুজালেম,"]
+    - ["and from there beyond the seven heavens.", "আর সেখান থেকে সাত আসমানেরও ওপরে।"]
     screen: "Al-Isra wal-Miraj | اسراء و معراج"
     move: Stars fade in; seven gold and teal arcs rise one by one
     src: Cover
   - say: "At the Bolton Conference, Shaykh Muhammad Saqib Iqbal walked his listeners through that night. We follow his lecture, and we mark on screen where the sources differ from it. One question leads the way. How can one night hold such a journey?"
+    subs:
+    - ["At the Bolton Conference, Shaykh Muhammad Saqib Iqbal", "বোল্টন কনফারেন্সে শায়খ মুহাম্মদ সাকিব ইকবাল"]
+    - ["walked his listeners through that night.", "শ্রোতাদের সেই রাতের বর্ণনা শুনিয়েছেন।"]
+    - ["We follow his lecture,", "আমরা তাঁর বক্তব্য অনুসরণ করছি,"]
+    - ["and we mark on screen where the sources differ from it.", "আর যেখানে সূত্রের সঙ্গে অমিল আছে, তা পর্দায় দেখাচ্ছি।"]
+    - ["One question leads the way.", "একটি প্রশ্নই আমাদের পথ দেখাবে।"]
+    - ["How can one night hold such a journey?", "এক রাতে এত বড় সফর কীভাবে সম্ভব?"]
     screen: "Shaykh Muhammad Saqib Iqbal · Bolton Conference | شیخ محمد ثاقب اقبال"
     move: Title settles; a thin gold line leaves the Kaaba and stops at a question mark
     src: Cover; Ch. 1
