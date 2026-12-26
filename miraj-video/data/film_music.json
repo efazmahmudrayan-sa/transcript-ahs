@@ -1,0 +1,17 @@
+{"note": "part, first scene, file, start second in the file. Each piece plays until the next one begins.",
+ "pieces": [
+ [1,1,"Gentle_Reflection.mp3",0],
+ [2,1,"Heartfelt_Gratitude.mp3",0],
+ [3,1,"Rising_Hope.mp3",0],
+ [4,1,"Victory_March.mp3",0],
+ [5,1,"Peaceful_Contemplation.mp3",0],
+ [5,3,"Steady_Motivation.mp3",0],
+ [6,1,"Heartfelt_Gratitude.mp3",73],
+ [7,1,"Focused_Determination.mp3",0],
+ [8,1,"Morning_Serenity.mp3",0],
+ [8,3,"Gentle_Reflection.mp3",0],
+ [9,1,"Peaceful_Contemplation.mp3",10],
+ [10,1,"Rising_Hope.mp3",46],
+ [11,1,"Victory_March.mp3",104],
+ [12,1,"Steady_Motivation.mp3",38],
+ [13,1,"Gentle_Reflection.mp3",14]]}

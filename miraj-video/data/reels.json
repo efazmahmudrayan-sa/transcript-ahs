@@ -1,0 +1,12 @@
+[
+ {"id": "01-six-questions", "hook": ["One verse.", "Six questions."], "tag": "Quran 17:1", "seg": [[2, 2], [2, 3]], "music": ["Focused_Determination.mp3", 0]},
+ {"id": "02-safar-and-sayr", "hook": ["Travelling,", "or sightseeing?"], "seg": [[3, 1], [3, 2]], "music": ["Morning_Serenity.mp3", 0]},
+ {"id": "03-the-route", "hook": ["From Makkah,", "beyond the heavens"], "seg": [[4, 3]], "music": ["Rising_Hope.mp3", 0]},
+ {"id": "04-how-big-is-space", "hook": ["How large is", "the space below?"], "tag": "NASA JPL", "seg": [[5, 1], [5, 2]], "music": ["Peaceful_Contemplation.mp3", 0]},
+ {"id": "05-is-it-impossible", "hook": ["Was the journey", "impossible?"], "seg": [[5, 3], [5, 5]], "music": ["Steady_Motivation.mp3", 0]},
+ {"id": "06-seven-heavens", "hook": ["Who was in each", "of the 7 heavens?"], "seg": [[6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6]], "music": ["Heartfelt_Gratitude.mp3", 0]},
+ {"id": "07-things-that-speak", "hook": ["Three things", "that will speak"], "tag": "Jami al-Tirmidhi 2181", "seg": [[7, 1], [7, 2]], "music": ["Victory_March.mp3", 0]},
+ {"id": "08-fifty-to-five", "hook": ["Fifty prayers", "became five"], "seg": [[8, 1], [8, 2]], "music": ["Heartfelt_Gratitude.mp3", 118]},
+ {"id": "09-three-qualities", "hook": ["Three qualities", "to live by"], "tag": "Ibn Abi al-Dunya", "seg": [[8, 3]], "music": ["Gentle_Reflection.mp3", 0]},
+ {"id": "10-someone-is-praying", "hook": ["Someone is praying", "right now"], "tag": "Sunan al-Nasa’i 3939", "seg": [[10, 1], [10, 2]], "music": ["Peaceful_Contemplation.mp3", 18]}
+]

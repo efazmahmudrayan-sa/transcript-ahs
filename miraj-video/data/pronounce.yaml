@@ -1,0 +1,115 @@
+# IPA read by the voice model. Its English sound set has no true ح, ع or ق; the nearest sound is used.
+honorifics: {"ﷺ": "peace be upon him", "﵇": "alayhis-salam", "﵀": "rahimahullah"}
+words:
+  Sallallahu: sˌælæˈlɑːhuː
+  alayhi: ælˈIhi
+  wasallam: wæsˈælæm
+  alayhis-salam: ælˈIhɪs sælˈɑːm
+  rahimahullah: ɹˈæhɪmæhˌʊlɑː
+  Allah: ælˈɑː
+  Muhammad: muhˈæmæd
+  Shaykh: ʃˈAx
+  Saqib: sˈɑːkɪb
+  Iqbal: ɪkbˈɑːl
+  Miraj: mɪɹˈɑːʤ
+  al-Masjid al-Haram: æl mˈæsʤɪd æl hæɹˈɑːm
+  Al-Masjid al-Haram: æl mˈæsʤɪd æl hæɹˈɑːm
+  al-Masjid al-Aqsa: æl mˈæsʤɪd æl ˈæksɑː
+  Al-Masjid al-Aqsa: æl mˈæsʤɪd æl ˈæksɑː
+  al-Aqsa: æl ˈæksɑː
+  Makkah: mˈækæ
+  Quran: kʊɹˈɑːn
+  laylan: lˈAlæn
+  Subhan: sʊbhˈɑːn
+  surahs: sˈʊəɹəz
+  Bani Isra'il: bˈæni ɪsɹɑːˈiːl
+  Al-Kahf: æl kˈæhf
+  Maryam: mˈæɹjæm
+  Isa: ˈiːsɑː
+  Yahya: jˈæhjɑː
+  abd: ˈæbd
+  ma'bud: mæhbˈuːd
+  Safar: sˈæfæɹ
+  safar: sˈæfæɹ
+  Sayr: sˈAɹ
+  sayr: sˈAɹ
+  Sahih: sæhˈiːh
+  al-Bukhari: æl buxˈɑːɹi
+  Muslim: mˈʊslɪm
+  Muslims: mˈʊslɪmz
+  Sidrat al-Muntaha: sˈɪdɹæt æl mˈʊntæhɑː
+  al-Nawawi: æn næwˈæwi
+  Buraq: bʊɹˈɑːk
+  Jibril: ʤɪbɹˈiːl
+  Rafraf: ɹˈæfɹæf
+  fahm: fˈæhm
+  hadith: hædˈiːθ
+  bid'ah: bˈɪdæ
+  fisq: fˈɪsk
+  al-Bayt al-Ma'mur: æl bˈAt æl mæmˈʊəɹ
+  qiblah: kˈɪblæ
+  Kaaba: kˈɑːbæ
+  Musa: mˈuːsɑː
+  Harakah bidh-dhat: hˈæɹækæ bɪð ðˈɑːt
+  Harakah bil-arad: hˈæɹækæ bɪl ˈæɹæd
+  A'yahuma: ˌæjæhˈuːmɑː
+  Hamza: hˈæmzæ
+  Adam: ˈɑːdæm
+  Ayn: ˈIn
+  Ya: jˈɑː
+  ya: jˈɑː
+  Yusuf: jˈuːsʊf
+  Alif: ˈælɪf
+  alif: ˈælɪf
+  Idris: ɪdɹˈiːs
+  Ha: hˈɑː
+  Harun: hɑːɹˈuːn
+  Mim: mˈiːm
+  Dal: dˈɑːl
+  Shariah: ʃæɹˈiːæ
+  Ibrahim: ɪbɹɑːhˈiːm
+  tawhid: tWhˈiːd
+  ummah: ˈʊmæ
+  mudda'i: mˈʊddæˌiː
+  Mahdi: mˈæhdi
+  Dajjal: dæʤʤˈɑːl
+  Yajuj: jæʤˈuːʤ
+  Majuj: mæʤˈuːʤ
+  Jami al-Tirmidhi: ʤˈɑːmi æt tˈɪɹmɪði
+  rakahs: ɹˈækæz
+  sunnah: sˈʊnæ
+  Duha: dˈʊhɑː
+  Tahajjud: tæhˈæʤʤʊd
+  Witr: wˈɪtɹ
+  Imam: ɪmˈɑːm
+  Yunus ibn Matta: jˈuːnʊs ˈɪbn mˈættɑː
+  Yunus: jˈuːnʊs
+  Malik: mˈɑːlɪk
+  al-Juwayni: æl ʤʊwˈAni
+  Ibn Taymiyyah: ˈɪbn tAmˈiːjæ
+  al-Nasa'i: æn næsˈɑːi
+  al-Kawthar: æl kˈWθæɹ
+  kawthar: kˈWθæɹ
+  Qalil: kælˈiːl
+  qalil: kælˈiːl
+  Kathir: kæθˈiːɹ
+  Akthar: ˈækθæɹ
+  kithar: kɪθˈɑːɹ
+  kuthar: kʊθˈɑːɹ
+  ataina: ɑːtˈAnɑː
+  a'tayna: æhtˈAnɑː
+  A'tayna: æhtˈAnɑː
+  jinn: ʤˈɪn
+  Bayt al-Maqdis: bˈAt æl mˈækdɪs
+  Maymuna bint Sa'd: mAmˈuːnæ bˈɪnt sˈɑːd
+  al-Ju'fi: æl ʤˈuːfi
+  Yaman: jæmˈɑːn
+  Khwaja: xwˈɑːʤæ
+  Mu'in al-Din: muˈiːn æd dˈiːn
+  Chishti: ʧˈɪʃti
+  Ibn Abi al-Dunya: ˈɪbn ˈæbi æd dˈʊnjɑː
+  Ibn Majah: ˈɪbn mˈɑːʤæ
+  Subhan Allah: sʊbhˈɑːnæ lˈɑː
+  alhamdulillah: ælhˈæmdu lɪlˈɑː
+  la ilaha illa Allah: lˈɑː ɪlˈɑːhæ ˌɪlælˈɑː
+  Allahu akbar: ælˈɑːhu ˈækbɑː
