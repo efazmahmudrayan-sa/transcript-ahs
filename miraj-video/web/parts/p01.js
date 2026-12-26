@@ -1,0 +1,10 @@
+PARTS[1]=(t,S)=>{const [a,b]=S,nm=cue(b,'At the Bolton'),src=cue(b,'We follow'),q=cue(b,'One question'),how=cue(b,'How can one');
+  bg(t,{v:'blue',sp:mix(1.6,.15,ramp(t,1,5)),dy:60*ramp(t,8,4)});
+  camseq(t,[[0,{yaw:-.7,pitch:.02,dist:40,ty:30,tx:0,cx:1400}],[2,{yaw:-.25,pitch:.16,dist:62,ty:15.5,tx:0,cx:1440,cy:500},7],[nm-1,{yaw:.15,pitch:.2,dist:66,ty:15,tx:0,cx:1440,cy:490},9],[q-.9,{yaw:-.42,pitch:.22,dist:25,ty:3.4,tx:-10.5,cx:W/2,cy:500},2.6],[q+1.7,{yaw:.04,pitch:.17,dist:62,ty:15.5,tx:-2,cx:800,cy:490},5]]);
+  const v=mix(ramp(t,1,3)*(1-.8*ramp(t,nm-1,1.4)),1,ramp(t,q-1,1.4));
+  journey(t,{a:v,k:ramp(t,2.4,5.6),r:4.3*ease((t-q-.4)/6.4),lit:[...Array(7)].map((_,i)=>.9*show(t,6.4+i*.3,8.4+i*.3,.8)+.7*ramp(t,q+3.2+i*.3,.7)),names:ramp(t,q,1)*(1-ramp(t,how+1.4,1))});
+  GA=1-ramp(t,nm-.9,.8);K('Al-Isra',120,430,t,1.1,{size:170,font:'Amiri',w:400,grad:1,align:'left'});K('wal-Miraj',120,600,t,1.6,{size:170,font:'Amiri',w:400,grad:1,align:'left'});UR('اسراء و معراج',130,755,t,2.6,{size:80,color:INK,align:'left'});GA=1;
+  GA=1-ramp(t,src-.7,.7);const e=ramp(t,nm-.2,1);glass(W/2-590,320,1180,390,e,{lit:.5,c:GOLD});pl([[W/2-60,430],[W/2+60,430]],{c:GOLD,w:3,a:e});T('BOLTON CONFERENCE',W/2,400,{size:28,w:700,track:.22,color:GOLD,a:e});K('Shaykh Muhammad Saqib Iqbal',W/2,530,t,nm+.3,{size:70,w:700});UR('شیخ محمد ثاقب اقبال',W/2,645,t,nm+1.1,{size:56});GA=1;
+  GA=1-ramp(t,q-.9,.7);K('The sources',W/2,350,t,src-.1,{size:84,w:300});[['Quran',500,480],['Bukhari',930,480],['Muslim',1370,480],['Tirmidhi',500,610],["Nasa'i",930,610],['Ibn Majah',1370,610]].forEach(([s,x,y],i)=>{const k=ramp(t,src+.5+i*.22,.8);pill(s,x+30,y+30*(1-k),k,{c:i%2?TEAL:GOLD,size:46})});GA=1;
+  const h=how+2;K('One night.',1230,440,t,h,{size:104,w:700,align:'left'});K('How?',1230,590,t,h+1.1,{size:140,font:'Amiri',w:400,grad:1,align:'left'});UR('ایک رات میں؟',1240,725,t,h+2,{size:58,align:'left'});
+};
