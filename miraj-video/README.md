@@ -20,3 +20,6 @@ A scene finds its moments by the spoken words (`cue`), so if a phrase in the scr
 
 ## Upright reels (1080x1920)
 `data/reels.json` lists the ten reels and the scenes they use. `tools/reel.js BUILD OUT N` renders the picture (`web/reel.js` sets the scenes out for a phone), then `tools/reel_sound.py BUILD OUT N` adds the voice and the music named in `data/reels.json`. The music files go in `data/music/`, which is not committed.
+
+## Music under the film
+`data/film_music.json` says which file from `data/music/` plays under which part. `join.py` uses it when every file is there, and otherwise falls back to the computed hum. Either way it is silent during verses.
