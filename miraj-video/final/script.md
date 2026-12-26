@@ -1,6 +1,6 @@
 # al-Isra wal-Miraj: script
 
-Length 19:17 · 2407 words
+Length 15:43 · 2407 words
 
 ## 1. One night (0:00)
 
@@ -20,7 +20,7 @@ From Makkah to Jerusalem,
 and from there beyond the seven heavens.  
 আর সেখান থেকে সাত আসমানেরও ওপরে।
 
-### 1.2 · 0:12
+### 1.2 · 0:09
 
 Source: Cover; Ch. 1
 
@@ -42,15 +42,15 @@ One question leads the way.
 How can one night hold such a journey?  
 এক রাতে এত বড় সফর কীভাবে সম্ভব?
 
-## 2. The verse and six questions (0:33)
+## 2. The verse and six questions (0:25)
 
-### 2.1 · 0:33
+### 2.1 · 0:25
 
 Source: Quran 17:1; Ch. 2
 
 > سُبْحَـٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَـٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَـٰتِنَآ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ
 >
-> Quran 17:1, shown in silence for 14 seconds
+> Quran 17:1, shown in silence for 26.25225 seconds
 
 The meaning is this.  
 এর অর্থ হলো:
@@ -86,7 +86,7 @@ From where? To where? And why?
 This one verse, he says, answers all six.  
 তাঁর কথায়, এই একটি আয়াতেই ছয়টির উত্তর আছে।
 
-### 2.3 · 1:23
+### 2.3 · 1:19
 
 Source: Ch. 4, 5
 
@@ -114,7 +114,7 @@ To where? Al-Masjid al-Aqsa.
 And why? So that Allah could show him His signs.  
 আর কেন? আল্লাহ যেন তাঁকে নিদর্শন দেখান।
 
-### 2.4 · 1:47
+### 2.4 · 1:38
 
 Source: Ch. 4
 
@@ -130,7 +130,7 @@ The verse does not say that a man took himself.
 It says that Allah took him.  
 বলা হয়েছে, আল্লাহ তাঁকে নিয়ে গেছেন।
 
-### 2.5 · 2:04
+### 2.5 · 1:52
 
 Source: Ch. 3
 
@@ -149,7 +149,7 @@ Maryam tells of the miraculous birth of Isa ﵇.
 Three surahs, three wonders.  
 তিনটি সুরা, তিনটি বিস্ময়।
 
-### 2.6 · 2:25
+### 2.6 · 2:09
 
 Source: Ch. 4
 
@@ -171,9 +171,9 @@ The Prophet ﷺ rose higher still, and yet, in the Shaykh's words:
 “He is still a abd. He is not a ma'bud.”  
 “তিনি তবু আবদ। তিনি মাবুদ নন।”
 
-## 3. Sayr, safar and the night (2:50)
+## 3. Sayr, safar and the night (2:28)
 
-### 3.1 · 2:50
+### 3.1 · 2:28
 
 Source: Ch. 7
 
@@ -192,7 +192,7 @@ Sayr is sightseeing.
 You stop, you look, and you enjoy every moment.  
 আপনি থামেন, দেখেন, প্রতিটি মুহূর্ত উপভোগ করেন।
 
-### 3.2 · 3:06
+### 3.2 · 2:41
 
 Source: Ch. 7
 
@@ -217,7 +217,7 @@ If this was his sightseeing,
 the Shaykh asks us to imagine his speed when he truly makes haste.  
 তবে তিনি যখন দ্রুত চলেন তখন গতি কত, ভাবতে বলেন শায়খ।
 
-### 3.3 · 3:32
+### 3.3 · 3:02
 
 Source: Ch. 9
 
@@ -230,13 +230,13 @@ There is no sun, and the Shaykh says that no moon was in view.
 His answer comes from another verse.  
 তাঁর উত্তর আসে আরেকটি আয়াত থেকে।
 
-### 3.4 · 3:45
+### 3.4 · 3:12
 
 Source: Quran 33:46; Ch. 9
 
 > وَدَاعِيًا إِلَى ٱللَّهِ بِإِذْنِهِۦ وَسِرَاجًا مُّنِيرًا
 >
-> Quran 33:46, shown in silence for 8 seconds
+> Quran 33:46, shown in silence for 7.966541666666666 seconds
 
 Here the Prophet ﷺ is called one who invites to Allah by His permission,  
 এখানে নবীজি ﷺ-কে বলা হয়েছে আল্লাহর অনুমতিতে তাঁর দিকে আহ্বানকারী,
@@ -253,9 +253,9 @@ The Shaykh's view is that the Prophet ﷺ did not.
 He saw the creation of Allah by his own light.  
 তিনি আল্লাহর সৃষ্টি দেখেছেন নিজের আলোয়।
 
-## 4. The reports, the route and the rulings (4:17)
+## 4. The reports, the route and the rulings (3:38)
 
-### 4.1 · 4:17
+### 4.1 · 3:38
 
 Source: Ch. 10
 
@@ -271,7 +271,7 @@ Each passed on a part of what he heard,
 so the reports differ in their details.  
 তাই বর্ণনাগুলোর খুঁটিনাটি আলাদা।
 
-### 4.2 · 4:33
+### 4.2 · 3:50
 
 Source: Ch. 10; Bukhari 349; Muslim 173
 
@@ -302,7 +302,7 @@ He credits this to Imam al-Nawawi.
 In his words, “the contradiction is in our fahm, in our understanding.”  
 তাঁর কথায়, “বিরোধ আমাদের ফাহমে, আমাদের বুঝে।”
 
-### 4.3 · 5:06
+### 4.3 · 4:18
 
 Source: Ch. 11
 
@@ -330,7 +330,7 @@ And beyond it, on the Rafraf,
 which the Shaykh describes as a green throne.  
 শায়খ যাকে সবুজ আসন বলে বর্ণনা করেন।
 
-### 4.4 · 5:34
+### 4.4 · 4:42
 
 Source: Ch. 12
 
@@ -352,7 +352,7 @@ because it rests on well-known hadith.
 To deny what lies beyond is sinfulness, fisq.  
 তার ওপরের অংশ অস্বীকার করা পাপ, ফিসক।
 
-### 4.5 · 5:59
+### 4.5 · 5:02
 
 Source: Ch. 13
 
@@ -371,9 +371,9 @@ A different side was dominant at each stage.
 But his body, the Shaykh says, was present throughout.  
 তবে শায়খ বলেন, তাঁর দেহ পুরো সফরেই ছিল।
 
-## 5. Space, speed and the possible (6:21)
+## 5. Space, speed and the possible (5:19)
 
-### 5.1 · 6:21
+### 5.1 · 5:19
 
 Source: Ch. 14
 
@@ -392,7 +392,7 @@ Seventy thousand angels go around it,
 and each receives that honour only once.  
 আর প্রত্যেকে এ সম্মান পান একবারই।
 
-### 5.2 · 6:41
+### 5.2 · 5:35
 
 Source: Ch. 15; NASA JPL
 
@@ -417,7 +417,7 @@ would take about 1.76 billion years.
 And all these stars, the Shaykh says, are still beneath the first heaven.  
 শায়খ বলেন, এই সব তারা এখনো প্রথম আসমানের নিচে।
 
-### 5.3 · 7:09
+### 5.3 · 5:58
 
 Source: Ch. 15, 17
 
@@ -439,7 +439,7 @@ But close to that speed, time runs very slowly.
 Time is not the same for everyone.  
 সময় সবার জন্য এক নয়।
 
-### 5.4 · 7:34
+### 5.4 · 6:19
 
 Source: Ch. 16
 
@@ -464,7 +464,7 @@ The Prophet ﷺ was being carried at the speed of the Buraq,
 and not at his own, which is faster.  
 নিজের গতিতে নয়, যা আরও দ্রুত।
 
-### 5.5 · 8:04
+### 5.5 · 6:43
 
 Source: Ch. 20
 
@@ -483,9 +483,9 @@ A miracle breaks the second kind, never the first.
 “It's impossible for you, but it's not impossible for Allah.”  
 “তোমার জন্য অসম্ভব, কিন্তু আল্লাহর জন্য অসম্ভব নয়।”
 
-## 6. The seven heavens (8:28)
+## 6. The seven heavens (7:03)
 
-### 6.1 · 8:28
+### 6.1 · 7:03
 
 Source: Ch. 18
 
@@ -498,7 +498,7 @@ The Shaykh offers one word to remember the order: A'yahuma.
 Seven letters, seven heavens.  
 সাতটি অক্ষর, সাতটি আসমান।
 
-### 6.2 · 8:43
+### 6.2 · 7:14
 
 Source: Ch. 19
 
@@ -514,7 +514,7 @@ Adam ﵇ had to leave the Garden that he loved, and he returned to it.
 The Prophet ﷺ would leave Makkah, and he too would return.  
 নবীজি ﷺ-ও মক্কা ছাড়বেন, আবার ফিরবেন।
 
-### 6.3 · 9:09
+### 6.3 · 7:35
 
 Source: Ch. 21
 
@@ -533,7 +533,7 @@ And if the Prophet ﷺ could go up and come back, the Shaykh says,
 then Isa ﵇ can also come back to this world.  
 তবে ঈসা ﵇-ও এই দুনিয়ায় ফিরে আসতে পারেন।
 
-### 6.4 · 9:33
+### 6.4 · 7:53
 
 Source: Ch. 23
 
@@ -555,7 +555,7 @@ and when he forgave them he repeated the words of Yusuf ﵇:
 no blame is on you today.  
 আজ তোমাদের ওপর কোনো অভিযোগ নেই।
 
-### 6.5 · 9:57
+### 6.5 · 8:12
 
 Source: Ch. 24, 26
 
@@ -568,7 +568,7 @@ The Shaykh says that he was the first to be given the pen.
 Ha is for Harun ﵇, in the fifth heaven, the realm of mercy.  
 হা মানে হারুন ﵇, পঞ্চম আসমানে, দয়ার জগৎ।
 
-### 6.6 · 10:15
+### 6.6 · 8:27
 
 Source: Ch. 27, 31, 14
 
@@ -596,7 +596,7 @@ He sent his greeting of peace to this ummah, and with it words of remembrance:
 Subhan Allah, alhamdulillah, la ilaha illa Allah, Allahu akbar.  
 সুবহানাল্লাহ, আলহামদুলিল্লাহ, লা ইলাহা ইল্লাল্লাহ, আল্লাহু আকবার।
 
-### 6.7 · 10:46
+### 6.7 · 8:52
 
 Source: Ch. 22
 
@@ -621,9 +621,9 @@ And ya, Yajuj and Majuj.
 He urges us to learn this order first.  
 তিনি আগে এই ক্রমটি শিখতে বলেন।
 
-## 7. Prophecies (11:13)
+## 7. Prophecies (9:15)
 
-### 7.1 · 11:13
+### 7.1 · 9:15
 
 Source: Ch. 25; Tirmidhi 2181
 
@@ -639,7 +639,7 @@ until a man's whip speaks to him, and the strap of his sandal,
 and until his thigh tells him what his family did after he left.  
 আর তার উরু জানায়, সে বের হওয়ার পর পরিবার কী করেছে।
 
-### 7.2 · 11:36
+### 7.2 · 9:33
 
 Source: Ch. 25
 
@@ -664,9 +664,9 @@ For the whip, a walking stick with navigation.
 These matches are the Shaykh's own reading.  
 এই মিলগুলো শায়খের নিজস্ব ব্যাখ্যা।
 
-## 8. Fifty and five (11:59)
+## 8. Fifty and five (9:51)
 
-### 8.1 · 11:59
+### 8.1 · 9:51
 
 Source: Ch. 29
 
@@ -691,7 +691,7 @@ If fifty had remained, the Shaykh notes,
 a new prayer would begin about every twenty-eight minutes.  
 প্রায় প্রতি আটাশ মিনিটে নতুন নামাজ শুরু হতো।
 
-### 8.2 · 12:28
+### 8.2 · 10:15
 
 Source: Ch. 29
 
@@ -707,7 +707,7 @@ Eight of Duha. Eight of Tahajjud.
 Three of Witr. And two more after it. That makes fifty.  
 তিন বিতর। তারপর আরও দুই। মোট পঞ্চাশ।
 
-### 8.3 · 12:49
+### 8.3 · 10:31
 
 Source: Ch. 28; Ibn Abi al-Dunya
 
@@ -729,7 +729,7 @@ A tongue moist with the remembrance of Allah.
 And parents who are pleased with you.  
 আর আপনার ওপর সন্তুষ্ট মা-বাবা।
 
-### 8.4 · 13:08
+### 8.4 · 10:47
 
 Source: Ch. 30
 
@@ -757,9 +757,9 @@ and can help his ummah by the permission of Allah.
 This is the Shaykh's view.  
 এটি শায়খের মত।
 
-## 9. Beyond place (13:35)
+## 9. Beyond place (11:08)
 
-### 9.1 · 13:35
+### 9.1 · 11:08
 
 Source: Ch. 32; Bukhari 4604
 
@@ -778,7 +778,7 @@ Yunus ﵇ called upon his Lord from inside the whale,
 in the depths of the sea.  
 সাগরের গভীর থেকে।
 
-### 9.2 · 13:57
+### 9.2 · 11:26
 
 Source: Ch. 32
 
@@ -803,9 +803,9 @@ and is beyond place and time.
 He takes this explanation from Imam Malik and al-Juwayni.  
 এ ব্যাখ্যা তিনি নেন ইমাম মালিক ও জুওয়াইনি থেকে।
 
-## 10. The beloved things (14:27)
+## 10. The beloved things (11:50)
 
-### 10.1 · 14:27
+### 10.1 · 11:50
 
 Source: Ch. 36; Nasa'i 3939
 
@@ -824,7 +824,7 @@ In the love of women,
 the Shaykh hears a call to give wives their rights in full.  
 শায়খ স্ত্রীর হক পুরোপুরি আদায়ের আহ্বান দেখেন।
 
-### 10.2 · 14:49
+### 10.2 · 12:08
 
 Source: Ch. 36
 
@@ -843,7 +843,7 @@ He sees this as a gift from Allah,
 so that the coolness of those eyes never ends.  
 যেন সেই চোখের শীতলতা কখনো না ফুরায়।
 
-### 10.3 · 15:09
+### 10.3 · 12:23
 
 Source: Ch. 37
 
@@ -853,15 +853,15 @@ The Shaykh also relates a long story in which the Companions,
 and then Jibril ﵇, name the things they love.  
 তারপর জিবরাইল ﵇, নিজেদের প্রিয় জিনিসের কথা বলেন।
 
-## 11. Al-Kawthar (15:21)
+## 11. Al-Kawthar (12:32)
 
-### 11.1 · 15:21
+### 11.1 · 12:32
 
 Source: Quran 108:1; 4:77; Ch. 38
 
 > إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ
 >
-> Quran 108:1, shown in silence for 6 seconds
+> Quran 108:1, shown in silence for 5.955104166666667 seconds
 
 We have given you al-Kawthar.  
 আমি আপনাকে আল-কাওসার দান করেছি।
@@ -884,7 +884,7 @@ The Quran calls all the enjoyment of this world qalil, a little.
 If we cannot count even that, he asks, who can count al-Kawthar?  
 তিনি বলেন, সেটুকুই গুনতে না পারলে আল-কাওসার গুনবে কে?
 
-### 11.2 · 15:55
+### 11.2 · 13:01
 
 Source: Ch. 38
 
@@ -900,13 +900,13 @@ To give may mean to lend for a while.
 A'tayna means given for good.  
 "আ'তাইনা" মানে একেবারে দিয়ে দেওয়া।
 
-### 11.3 · 16:09
+### 11.3 · 13:12
 
 Source: Quran 51:56; Ch. 38
 
 > وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ
 >
-> Quran 51:56, shown in silence for 7 seconds
+> Quran 51:56, shown in silence for 7.783687499999999 seconds
 
 I did not create jinn and mankind except to worship Me.  
 আমি জিন ও মানুষকে কেবল আমার ইবাদতের জন্যই সৃষ্টি করেছি।
@@ -923,13 +923,13 @@ Gifts may reach us through angels, and through His Messenger ﷺ.
 But worship is for Allah alone.  
 কিন্তু ইবাদত শুধু আল্লাহর জন্য।
 
-### 11.4 · 16:38
+### 11.4 · 13:38
 
 Source: Quran 108:2; Bukhari 1344; Ch. 38, 39
 
 > فَصَلِّ لِرَبِّكَ وَٱنْحَرْ
 >
-> Quran 108:2, shown in silence for 6 seconds
+> Quran 108:2, shown in silence for 3.2645 seconds
 
 So pray to your Lord, and sacrifice.  
 তাই আপনার রবের জন্য নামাজ পড়ুন ও কুরবানি করুন।
@@ -949,7 +949,7 @@ The keys are handed over, for the Prophet ﷺ said
 that he was given the keys of the treasures of the earth.  
 তাঁকে পৃথিবীর ধনভান্ডারের চাবি দেওয়া হয়েছে।
 
-### 11.5 · 17:11
+### 11.5 · 14:02
 
 Source: Ch. 40; Ibn Majah 1407
 
@@ -974,9 +974,9 @@ and so, the Shaykh says, they accepted him.
 All of this is his own reading.  
 এ সবই তাঁর নিজস্ব ব্যাখ্যা।
 
-## 12. Your world, and gratitude (17:36)
+## 12. Your world, and gratitude (14:23)
 
-### 12.1 · 17:36
+### 12.1 · 14:23
 
 Source: Ch. 42
 
@@ -1001,7 +1001,7 @@ and to deny that is disbelief.
 But this world was not where he began.  
 তবে এই দুনিয়া তাঁর শুরু নয়।
 
-### 12.2 · 18:06
+### 12.2 · 14:46
 
 Source: Ch. 43
 
@@ -1029,9 +1029,9 @@ should remember Khwaja Mu'in al-Din Chishti ﵀.
 His message is to honour those who brought us faith.  
 তাঁর বার্তা, যাঁরা ঈমান পৌঁছে দিয়েছেন তাঁদের সম্মান করা।
 
-## 13. The journey in one view (18:35)
+## 13. The journey in one view (15:10)
 
-### 13.1 · 18:35
+### 13.1 · 15:10
 
 Source: Ch. 4, 11, 29
 
@@ -1053,7 +1053,7 @@ Glory be to the One who took His servant.
 He came back with a gift for every one of us: five prayers a day.  
 তিনি ফিরলেন আমাদের সবার জন্য উপহার নিয়ে: দিনে পাঁচ ওয়াক্ত নামাজ।
 
-### 13.2 · 18:57
+### 13.2 · 15:28
 
 Source: Sources
 
