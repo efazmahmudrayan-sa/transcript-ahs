@@ -24,11 +24,16 @@ for n in map(int,sys.argv[3:]):
         for x in difflib.SequenceMatcher(None,ref,hy,autojunk=False).get_matching_blocks():
             for k in range(x.size): mp[x.a+k]=ti[x.b+k]
         ks=sorted(mp); at=lambda q:float(np.interp(q,ks,[mp[k] for k in ks]))
-        sil=s.get('silent',0); v0=S['lead']+sil+(1 if sil else 0); tail=s.get('tail',S['tail']); q=0; st=[]
+        sil=s.get('silent',0); rec=None
+        # a recording in data/recitation (17-1.mp3 …) takes the place of the silence; it is only levelled, never altered
+        if s.get('verse') and (r:=sorted((root/'data/recitation').glob(s['verse'].replace(':','-')+'.*'))): rec=load(str(r[0]),SR,f"volume={S['lufs']-lufs(str(r[0]))}dB,alimiter=limit=0.84:level=false"); sil=len(rec)/SR+.6
+        v0=S['lead']+sil+(1 if sil else 0); tail=s.get('tail',S['tail']); q=0; st=[]
         for en,bn in s['subs']: st.append(at(q) if q else 0.0); q+=len(al(en))
         subs=[dict(s=round(t+v0+st[k],3),e=round(t+v0+(st[k+1] if k+1<len(st) else sec+1.2),3),en=e,bn=b) for k,(e,b) in enumerate(s['subs'])]
         d=v0+sec+tail; out.append(dict(start=t,end=t+d,voice=t+v0,voice_end=t+v0+sec,verse=s.get('verse'),silent=sil,src=s['src'],subs=subs))
-        pcm+= [np.zeros(round(v0*SR),'f4'),a,np.zeros(round(d*SR)-round(v0*SR)-len(a),'f4')]; t+=d
+        gap=np.zeros(round(v0*SR),'f4')
+        if rec is not None: k0=round((S['lead']+.9)*SR); gap[k0:k0+len(rec)]=rec[:len(gap)-k0]
+        pcm+= [gap,a,np.zeros(round(d*SR)-round(v0*SR)-len(a),'f4')]; t+=d
     fr=round(t*S['fps']); a=np.concatenate(pcm); a=np.pad(a,(0,max(0,fr*SR//S['fps']-len(a))))[:fr*SR//S['fps']]
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-',str(B/f'p{n:02}.wav')],input=a.astype('f4').tobytes(),check=True)
     json.dump(dict(n=n,title=p['title'],verses=D['verses'],frames=fr,fps=S['fps'],colors=D['colors'],scenes=out),open(B/f'p{n:02}.json','w'),ensure_ascii=False,indent=1)
