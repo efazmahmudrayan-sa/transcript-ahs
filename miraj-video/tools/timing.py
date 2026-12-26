@@ -2,7 +2,7 @@
 import sys,yaml,json,pathlib,re,difflib,subprocess
 import numpy as np
 from faster_whisper import WhisperModel
-root=pathlib.Path(__file__).parent.parent; D=yaml.safe_load(open(root/'data/video.yaml')); S=D['settings']
+root=pathlib.Path(__file__).parent.parent; D=__import__('common').load(); S=D['settings']
 A,B=map(pathlib.Path,sys.argv[1:3]); B.mkdir(parents=True,exist_ok=True); m=WhisperModel('small.en',compute_type='int8',cpu_threads=4)
 SR=48000
 def load(f,sr,af='anull'): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af',af,'-ar',str(sr),'-ac','1','-f','f32le','-'],capture_output=True,check=True).stdout,'f4')
@@ -27,11 +27,11 @@ for n in map(int,sys.argv[3:]):
         sil=s.get('silent',0); v0=S['lead']+sil+(1 if sil else 0); tail=s.get('tail',S['tail']); q=0; st=[]
         for en,bn in s['subs']: st.append(at(q) if q else 0.0); q+=len(al(en))
         subs=[dict(s=round(t+v0+st[k],3),e=round(t+v0+(st[k+1] if k+1<len(st) else sec+1.2),3),en=e,bn=b) for k,(e,b) in enumerate(s['subs'])]
-        d=v0+sec+tail; out.append(dict(start=t,end=t+d,voice=t+v0,voice_end=t+v0+sec,verse=s.get('verse'),silent=sil,screen=s['screen'],subs=subs))
+        d=v0+sec+tail; out.append(dict(start=t,end=t+d,voice=t+v0,voice_end=t+v0+sec,verse=s.get('verse'),silent=sil,src=s['src'],subs=subs))
         pcm+= [np.zeros(round(v0*SR),'f4'),a,np.zeros(round(d*SR)-round(v0*SR)-len(a),'f4')]; t+=d
     fr=round(t*S['fps']); a=np.concatenate(pcm); a=np.pad(a,(0,max(0,fr*SR//S['fps']-len(a))))[:fr*SR//S['fps']]
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-',str(B/f'p{n:02}.wav')],input=a.astype('f4').tobytes(),check=True)
-    json.dump(dict(n=n,title=p['title'],frames=fr,fps=S['fps'],colors=D['colors'],verses=D['verses'],scenes=out),open(B/f'p{n:02}.json','w'),ensure_ascii=False,indent=1)
+    json.dump(dict(n=n,title=p['title'],verses=D['verses'],frames=fr,fps=S['fps'],colors=D['colors'],scenes=out),open(B/f'p{n:02}.json','w'),ensure_ascii=False,indent=1)
     al_=[x for o in out for x in o['subs']]
     for L in ('en','bn'): (B/f'p{n:02}.{L}.srt').write_text(''.join(f"{k}\n{stamp(x['s'])} --> {stamp(x['e'])}\n{x[L]}\n\n" for k,x in enumerate(al_,1)))
     print(n,fr,round(t,2)); [print(x['s'],x['e'],x['en']) for x in al_]

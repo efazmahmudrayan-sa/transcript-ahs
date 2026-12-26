@@ -4,7 +4,7 @@ import soundfile as sf
 from misaki import en,espeak
 from kokoro_onnx import Kokoro
 root=pathlib.Path(__file__).parent.parent
-D=yaml.safe_load(open(root/'data/video.yaml')); S=D['settings']
+D=__import__('common').load(); S=D['settings']
 LEX=yaml.safe_load(open(root/'data/pronounce.yaml'))
 out=pathlib.Path(sys.argv[1]); out.mkdir(parents=True,exist_ok=True); want={int(x) for x in sys.argv[2:]}
 M=os.environ.get('TTS_MODELS','.')
@@ -13,7 +13,7 @@ g=en.G2P(trf=False,british=True,fallback=espeak.EspeakFallback(british=True))
 rx=re.compile('('+'|'.join(sorted(map(re.escape,LEX['words']),key=len,reverse=True))+r')(?![A-Za-z])')
 def mark(t):
     for c,s in LEX['honorifics'].items(): t=t.replace(c,s)
-    return rx.sub(lambda m:f"[{m[1]}](/{LEX['words'][m[1]]}/)",t.replace('"',''))
+    return rx.sub(lambda m:f"[{m[1]}](/{LEX['words'][m[1]]}/)",re.sub('["“”]','',t))
 for p in D['parts']:
     if want and p['n'] not in want: continue
     for i,s in enumerate(p['scenes'],1):
