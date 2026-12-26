@@ -1,5 +1,5 @@
 // Shared drawing kit. Every picture depends only on the time t, so any frame can be drawn on its own.
-const W=1920,H=1080,cv=document.getElementById('c'),g=cv.getContext('2d',{willReadFrequently:false}),TAU=Math.PI*2;
+const W=1920,H=1080,cv=document.getElementById('c'),TAU=Math.PI*2;let g=cv.getContext('2d',{willReadFrequently:false});
 const PARTS={};let P,GA=1,blurDone=false;
 const GOLD='#f0c674',PALE='#ffe9b8',TEAL='#4fd6cb',BLUE='#7fb2ff',INK='#f6f3ea',DIM='#a9b6d6',DEEP='#050a1c';
 const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>{x=clamp(x);return x*x*x*(x*(6*x-15)+10)},out3=x=>1-Math.pow(1-clamp(x),3);

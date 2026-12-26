@@ -17,3 +17,6 @@ A scene finds its moments by the spoken words (`cue`), so if a phrase in the scr
 ## Sound bed and recitation
 - `tools/music.py SECONDS OUT.wav` computes a choir-like hum (no instruments, no samples). `tools/join.py` lowers it under speech and stops it during verses. Both need numpy, scipy and soundfile.
 - Put recitations in `data/recitation/` as `17-1.mp3`, `33-46.mp3`, `108-1.mp3`, `51-56.mp3`, `108-2.mp3` before running `tools/timing.py`. The folder is not committed. Without a file, the verse is shown in silence.
+
+## Upright reels (1080x1920)
+`data/reels.json` lists the ten reels and the scenes they use. `tools/reel.js BUILD OUT N` renders the picture (`web/reel.js` sets the scenes out for a phone), then `tools/reel_sound.py BUILD HUM48.wav OUT N` adds the sound. `join.py` leaves `hum48.wav` in its build folder.
