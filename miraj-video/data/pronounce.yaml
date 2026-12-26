@@ -1,5 +1,5 @@
 # IPA read by the voice model. Its English sound set has no true ح, ع or ق; the nearest sound is used.
-honorifics: {"ﷺ": "Sallallahu alayhi wasallam", "﵇": "alayhis-salam", "﵀": "rahimahullah"}
+honorifics: {"ﷺ": "peace be upon him", "﵇": "alayhis-salam", "﵀": "rahimahullah"}
 words:
   Sallallahu: sˌælæˈlɑːhuː
   alayhi: ælˈIhi

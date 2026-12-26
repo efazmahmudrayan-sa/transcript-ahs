@@ -12,6 +12,7 @@ k=Kokoro(M+'/kokoro-v1.0.onnx',M+'/voices-v1.0.bin')
 g=en.G2P(trf=False,british=True,fallback=espeak.EspeakFallback(british=True))
 rx=re.compile('('+'|'.join(sorted(map(re.escape,LEX['words']),key=len,reverse=True))+r')(?![A-Za-z])')
 def mark(t):
+    t=re.sub(r'\s*ﷺ(?=(.?))',lambda m:', '+LEX['honorifics']['ﷺ']+('' if m[1] in '.,:;?!' else ','),t)       # set off by commas, as it is spoken
     for c,s in LEX['honorifics'].items(): t=t.replace(c,s)
     return rx.sub(lambda m:f"[{m[1]}](/{LEX['words'][m[1]]}/)",re.sub('["“”]','',t))
 for p in D['parts']:
