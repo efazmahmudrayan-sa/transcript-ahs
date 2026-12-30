@@ -1,0 +1,608 @@
+# তৃতীয় ভাগ|শব্দভাণ্ডার
+## শব্দ শেখার নিয়ম
+- প্রতিদিন ১০টি নতুন শব্দ নিন। আগের দিনের ১০টি আগে ঝালিয়ে নিন।
+- বিশেষ্যের অর্থের পরে **(স্ত্রী)** লেখা থাকলে শব্দটি স্ত্রীলিঙ্গ। কিছু লেখা না থাকলে পুংলিঙ্গ। মানুষ বোঝানো শব্দে লিঙ্গ অর্থ থেকেই বোঝা যায়, তাই আলাদা লেখা নেই।
+- শব্দটি দিয়ে সঙ্গে সঙ্গে একটি ছোট বাক্য বানান: یہ ... ہے {ye ... hai} (এটি ...)।
+
+## সংখ্যা ও গণনা
+উর্দু অঙ্ক: ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ (০ থেকে ৯)। ইংরেজি অঙ্কও এখন সমানভাবে চলে।
+### ১ থেকে ১০০
+@n
+ایک|ek
+دو|do
+تین|tiin
+چار|chaar
+پانچ|paaNch
+چھ|chhe
+سات|saat
+آٹھ|aaTh
+نو|nau
+دس|das
+گیارہ|gyaaraa
+بارہ|baaraa
+تیرہ|teraa
+چودہ|chaudaa
+پندرہ|pandraa
+سولہ|solaa
+سترہ|satraa
+اٹھارہ|aThaaraa
+انیس|unniis
+بیس|biis
+اکیس|ikkiis
+بائیس|baa'iis
+تئیس|te'iis
+چوبیس|chaubiis
+پچیس|pachchiis
+چھبیس|chhabbiis
+ستائیس|sattaa'iis
+اٹھائیس|aTThaa'iis
+انتیس|untiis
+تیس|tiis
+اکتیس|ikattiis
+بتیس|battiis
+تینتیس|taiNtiis
+چونتیس|chauNtiis
+پینتیس|paiNtiis
+چھتیس|chhattiis
+سینتیس|saiNtiis
+اڑتیس|aRtiis
+انتالیس|untaaliis
+چالیس|chaaliis
+اکتالیس|iktaaliis
+بیالیس|bayaaliis
+تینتالیس|taiNtaaliis
+چوالیس|chavaaliis
+پینتالیس|paiNtaaliis
+چھیالیس|chhiyaaliis
+سینتالیس|saiNtaaliis
+اڑتالیس|aRtaaliis
+انچاس|unchaas
+پچاس|pachaas
+اکاون|ikaavan
+باون|baavan
+ترپن|tirpan
+چون|chavvan
+پچپن|pachpan
+چھپن|chhappan
+ستاون|sattaavan
+اٹھاون|aTThaavan
+انسٹھ|unsaTh
+ساٹھ|saaTh
+اکسٹھ|iksaTh
+باسٹھ|baasaTh
+تریسٹھ|tiresaTh
+چونسٹھ|chauNsaTh
+پینسٹھ|paiNsaTh
+چھیاسٹھ|chhiyaasaTh
+سڑسٹھ|saRsaTh
+اڑسٹھ|aRsaTh
+انہتر|unhattar
+ستر|sattar
+اکہتر|ik'hattar
+بہتر|bahattar
+تہتر|tihattar
+چوہتر|chauhattar
+پچھتر|pachhattar
+چھہتر|chhihattar
+ستتر|satattar
+اٹھتر|aThattar
+اناسی|unaasii
+اسی|assii
+اکیاسی|ikyaasii
+بیاسی|bayaasii
+تراسی|tiraasii
+چوراسی|chauraasii
+پچاسی|pachaasii
+چھیاسی|chhiyaasii
+ستاسی|sataasii
+اٹھاسی|aThaasii
+نواسی|navaasii
+نوے|navve
+اکانوے|ikaanve
+بانوے|baanve
+ترانوے|tiraanve
+چورانوے|chauraanve
+پچانوے|pachaanve
+چھیانوے|chhiyaanve
+ستانوے|sattaanve
+اٹھانوے|aTThaanve
+ننانوے|ninnaanve
+سو|sau
+
+! কোনো কোনো সংখ্যার উচ্চারণে অঞ্চলভেদে সামান্য পার্থক্য আছে, যেমন ৫৫ অনেকে {pachpan}, কেউ {pichpan} বলেন। আগে ১–৩০ এবং দশকগুলো (৪০, ৫০, ৬০...) শিখুন।
+### বড় সংখ্যা ও ভগ্নাংশ
+@v
+صفر|sifr|শূন্য
+ہزار|hazaar|হাজার
+لاکھ|laakh|লাখ
+کروڑ|karoR|কোটি
+ارب|arab|একশ কোটি
+آدھا|aadhaa|অর্ধেক
+پاؤ|paa'o|পোয়া, সিকি ভাগ
+پونا|paunaa|পৌনে
+سوا|savaa|সোয়া
+ڈیڑھ|DeRh|দেড়
+ڈھائی|Dhaa'ii|আড়াই
+ساڑھے تین|saaRhe tiin|সাড়ে তিন
+
+### ক্রমবাচক
+@v
+پہلا|pehlaa|প্রথম
+دوسرا|duusraa|দ্বিতীয়, অন্য
+تیسرا|tiisraa|তৃতীয়
+چوتھا|chauthaa|চতুর্থ
+پانچواں|paaNchvaaN|পঞ্চম
+چھٹا|chhaTaa|ষষ্ঠ
+ساتواں|saatvaaN|সপ্তম
+آخری|aaxirii|শেষ
+
+! নিয়ম: পাঁচ থেকে পরের সংখ্যায় واں {vaaN} যোগ করলেই ক্রমবাচক হয় (ষষ্ঠ ছাড়া): دسواں {dasvaaN} দশম।
+
+## সময়, দিন ও মাস
+### সাত দিন
+@v
+ہفتہ|haftaa|শনিবার, সপ্তাহ
+اتوار|itvaar|রবিবার
+پیر|piir|সোমবার
+منگل|mangal|মঙ্গলবার
+بدھ|budh|বুধবার
+جمعرات|jumeraat|বৃহস্পতিবার (স্ত্রী)
+جمعہ|jumaa|শুক্রবার
+آج|aaj|আজ
+
+### ইংরেজি মাস
+@v
+جنوری|janvarii|জানুয়ারি
+فروری|farvarii|ফেব্রুয়ারি
+مارچ|maarch|মার্চ
+اپریل|aprail|এপ্রিল
+مئی|ma'ii|মে
+جون|juun|জুন
+جولائی|julaa'ii|জুলাই
+اگست|agast|আগস্ট
+ستمبر|sitambar|সেপ্টেম্বর
+اکتوبر|aktuubar|অক্টোবর
+نومبر|navambar|নভেম্বর
+دسمبر|disambar|ডিসেম্বর
+
+### হিজরি মাস
+@v
+محرم|muharram|মুহাররম
+صفر|safar|সফর
+ربیع الاول|rabii ul avval|রবিউল আউয়াল
+ربیع الثانی|rabii us saanii|রবিউস সানি
+جمادی الاول|jumaadal uulaa|জুমাদাল উলা
+جمادی الثانی|jumaadas saanii|জুমাদাস সানি
+رجب|rajab|রজব
+شعبان|shaabaan|শাবান
+رمضان|ramzaan|রমজান
+شوال|shavvaal|শাওয়াল
+ذوالقعدہ|zulqaadaa|জিলকদ
+ذوالحجہ|zulhijjaa|জিলহজ
+
+### সময়ের শব্দ
+@v
+صبح|subah|সকাল (স্ত্রী)
+دوپہر|dopehr|দুপুর (স্ত্রী)
+شام|shaam|সন্ধ্যা (স্ত্রী)
+رات|raat|রাত (স্ত্রী)
+کل|kal|গতকাল, আগামীকাল
+پرسوں|parsoN|পরশু
+ابھی|abhii|এইমাত্র, এখনই
+پھر|phir|আবার, তারপর
+ہمیشہ|hameshaa|সব সময়
+کبھی کبھی|kabhii kabhii|মাঝে মাঝে
+کبھی نہیں|kabhii nahiiN|কখনো না
+اکثر|aksar|প্রায়ই
+جلدی|jaldii|তাড়াতাড়ি
+دیر|der|দেরি (স্ত্রী)
+منٹ|minaT|মিনিট
+گھنٹہ|ghanTaa|ঘণ্টা
+مہینہ|mahiinaa|মাস
+سال|saal|বছর
+
+### কয়টা বাজে?
+@s
+کتنے بجے ہیں؟|kitne baje haiN?|কয়টা বাজে?
+ایک بجا ہے۔|ek bajaa hai.|একটা বাজে।
+تین بجے ہیں۔|tiin baje haiN.|তিনটা বাজে।
+سوا چار بجے ہیں۔|savaa chaar baje haiN.|সোয়া চারটা বাজে।
+ساڑھے پانچ بجے ہیں۔|saaRhe paaNch baje haiN.|সাড়ে পাঁচটা বাজে।
+پونے سات بجے ہیں۔|paune saat baje haiN.|পৌনে সাতটা বাজে।
+ڈیڑھ بجا ہے۔|DeRh bajaa hai.|দেড়টা বাজে।
+
+## পরিবার ও মানুষ
+@v
+خاندان|xaandaan|পরিবার
+والدین|vaalidain|পিতামাতা
+باپ / ابو|baap / abbuu|বাবা / আব্বু
+ماں / امی|maaN / ammii|মা / আম্মি
+بھائی|bhaa'ii|ভাই
+بہن|behen|বোন
+بیٹا|beTaa|ছেলে, পুত্র
+بیٹی|beTii|মেয়ে, কন্যা
+دادا|daadaa|দাদা
+دادی|daadii|দাদি
+نانا|naanaa|নানা
+نانی|naanii|নানি
+چچا|chachaa|চাচা
+چچی|chachii|চাচি
+پھوپھی|phuuphii|ফুপু
+ماموں|maamuuN|মামা
+خالہ|xaalaa|খালা
+شوہر|shauhar|স্বামী
+بیوی|biivii|স্ত্রী (বউ)
+سسر|susar|শ্বশুর
+ساس|saas|শাশুড়ি
+داماد|daamaad|জামাতা
+بہو|bahuu|পুত্রবধূ
+بچہ|bachchaa|শিশু, বাচ্চা
+رشتہ دار|rishtedaar|আত্মীয়
+دوست|dost|বন্ধু
+پڑوسی|paRosii|প্রতিবেশী
+مہمان|mehmaan|মেহমান
+
+## শরীর ও স্বাস্থ্য
+@v
+جسم|jism|শরীর
+سر|sar|মাথা
+بال|baal|চুল
+چہرہ|chehraa|মুখমণ্ডল
+آنکھ|aaNkh|চোখ (স্ত্রী)
+کان|kaan|কান
+ناک|naak|নাক (স্ত্রী)
+منہ|muNh|মুখ
+دانت|daaNt|দাঁত
+زبان|zabaan|জিহ্বা, ভাষা (স্ত্রী)
+گلا|galaa|গলা
+گردن|gardan|ঘাড় (স্ত্রী)
+کندھا|kandhaa|কাঁধ
+ہاتھ|haath|হাত
+انگلی|unglii|আঙুল (স্ত্রী)
+سینہ|siinaa|বুক
+پیٹ|peT|পেট
+کمر|kamar|কোমর (স্ত্রী)
+ٹانگ|Taang|পা (উরু থেকে) (স্ত্রী)
+پاؤں|paa'oN|পায়ের পাতা
+خون|xuun|রক্ত
+ہڈی|haDDii|হাড় (স্ত্রী)
+صحت|sehat|স্বাস্থ্য (স্ত্রী)
+بیماری|biimaarii|অসুখ (স্ত্রী)
+بخار|buxaar|জ্বর
+کھانسی|khaaNsii|কাশি (স্ত্রী)
+زکام|zukaam|সর্দি
+درد|dard|ব্যথা
+دوا|davaa|ওষুধ (স্ত্রী)
+زخم|zaxm|ক্ষত
+
+## খাবার ও পানীয়
+@v
+کھانا|khaanaa|খাবার
+ناشتہ|naashtaa|সকালের নাশতা
+چاول|chaaval|চাল, ভাত
+روٹی|roTii|রুটি (স্ত্রী)
+دال|daal|ডাল (স্ত্রী)
+گوشت|gosht|মাংস
+مرغی|murGii|মুরগি (স্ত্রী)
+مچھلی|machhlii|মাছ (স্ত্রী)
+انڈا|anDaa|ডিম
+سبزی|sabzii|সবজি (স্ত্রী)
+آلو|aaluu|আলু
+پیاز|piyaaz|পেঁয়াজ
+لہسن|lehsan|রসুন
+ادرک|adrak|আদা
+مرچ|mirch|মরিচ (স্ত্রী)
+نمک|namak|লবণ
+چینی|chiinii|চিনি (স্ত্রী)
+تیل|tel|তেল
+دودھ|duudh|দুধ
+دہی|dahii|দই
+مکھن|makkhan|মাখন
+پانی|paanii|পানি
+چائے|chaa'e|চা (স্ত্রী)
+پھل|phal|ফল
+آم|aam|আম
+کیلا|kelaa|কলা
+سیب|seb|আপেল
+انگور|anguur|আঙুর
+کھجور|khajuur|খেজুর (স্ত্রী)
+مٹھائی|miThaa'ii|মিষ্টি (স্ত্রী)
+شہد|shehd|মধু
+ذائقہ|zaa'iqaa|স্বাদ
+
+## ঘর ও জিনিসপত্র
+@v
+کمرہ|kamraa|কক্ষ
+دروازہ|darvaazaa|দরজা
+کھڑکی|khiRkii|জানালা (স্ত্রী)
+دیوار|diivaar|দেয়াল (স্ত্রী)
+چھت|chhat|ছাদ (স্ত্রী)
+باورچی خانہ|baavarchii xaanaa|রান্নাঘর
+غسل خانہ|Gusl xaanaa|গোসলখানা
+میز|mez|টেবিল (স্ত্রী)
+کرسی|kursii|চেয়ার (স্ত্রী)
+بستر|bistar|বিছানা
+تکیہ|takyaa|বালিশ
+پنکھا|pankhaa|পাখা
+بتی|battii|বাতি (স্ত্রী)
+چابی|chaabii|চাবি (স্ত্রী)
+تالا|taalaa|তালা
+گھڑی|ghaRii|ঘড়ি (স্ত্রী)
+آئینہ|aa'iinaa|আয়না
+پلیٹ|pleT|প্লেট (স্ত্রী)
+گلاس|gilaas|গ্লাস
+چمچ|chammach|চামচ
+چھری|chhurii|ছুরি (স্ত্রী)
+صابن|saabun|সাবান
+تولیہ|tauliyaa|তোয়ালে
+کپڑا|kapRaa|কাপড়
+قمیض|qamiiz|কামিজ, জামা (স্ত্রী)
+شلوار|shalvaar|সালোয়ার (স্ত্রী)
+جوتا|juutaa|জুতা
+چھتری|chhatrii|ছাতা (স্ত্রী)
+موبائل|mobaa'il|মোবাইল
+کاغذ|kaaGaz|কাগজ
+
+## শহর, পথ ও যাতায়াত
+@v
+شہر|shehr|শহর
+گاؤں|gaa'oN|গ্রাম
+ملک|mulk|দেশ
+سڑک|saRak|সড়ক (স্ত্রী)
+راستہ|raastaa|রাস্তা, পথ
+گلی|galii|গলি (স্ত্রী)
+چوک|chauk|মোড়
+پل|pul|সেতু
+مسجد|masjid|মসজিদ (স্ত্রী)
+مدرسہ|madrasaa|মাদ্রাসা
+اسکول|iskuul|স্কুল
+دفتر|daftar|অফিস
+ہسپتال|haspataal|হাসপাতাল
+دکان|dukaan|দোকান (স্ত্রী)
+بازار|baazaar|বাজার
+ڈاک خانہ|Daak xaanaa|ডাকঘর
+تھانہ|thaanaa|থানা
+ہوائی اڈہ|havaa'ii aDDaa|বিমানবন্দর
+گاڑی|gaaRii|গাড়ি (স্ত্রী)
+ریل گاڑی|rel gaaRii|ট্রেন (স্ত্রী)
+بس|bas|বাস (স্ত্রী)
+جہاز|jahaaz|জাহাজ, বিমান
+ٹکٹ|TikaT|টিকিট
+سامان|saamaan|মালপত্র
+دائیں|daa'eN|ডানে
+بائیں|baa'eN|বাঁয়ে
+سیدھا|siidhaa|সোজা
+قریب|qariib|কাছে
+دور|duur|দূরে
+یہاں / وہاں|yahaaN / vahaaN|এখানে / ওখানে
+
+## প্রকৃতি, আবহাওয়া ও প্রাণী
+@v
+آسمان|aasmaan|আকাশ
+زمین|zamiin|মাটি, পৃথিবী (স্ত্রী)
+سورج|suuraj|সূর্য
+چاند|chaaNd|চাঁদ
+ستارہ|sitaaraa|তারা
+بادل|baadal|মেঘ
+بارش|baarish|বৃষ্টি (স্ত্রী)
+ہوا|havaa|বাতাস (স্ত্রী)
+دھوپ|dhuup|রোদ (স্ত্রী)
+برف|barf|বরফ (স্ত্রী)
+طوفان|tuufaan|ঝড়
+گرمی|garmii|গরম, গ্রীষ্ম (স্ত্রী)
+سردی|sardii|ঠান্ডা, শীত (স্ত্রী)
+بہار|bahaar|বসন্ত (স্ত্রী)
+خزاں|xizaaN|শরৎ-হেমন্ত (স্ত্রী)
+پہاڑ|pahaaR|পাহাড়
+دریا|daryaa|নদী
+سمندر|samandar|সমুদ্র
+درخت|daraxt|গাছ
+پھول|phuul|ফুল
+گائے|gaa'e|গরু (স্ত্রী)
+بکری|bakrii|ছাগল (স্ত্রী)
+گھوڑا|ghoRaa|ঘোড়া
+ہاتھی|haathii|হাতি
+کتا|kuttaa|কুকুর
+بلی|billii|বিড়াল (স্ত্রী)
+پرندہ|parindaa|পাখি
+سانپ|saaNp|সাপ
+مچھر|machchhar|মশা
+شیر|sher|বাঘ, সিংহ
+
+## পেশা, শিক্ষা ও কাজ
+@v
+استاد|ustaad|শিক্ষক
+طالب علم|taalib ilm|ছাত্র
+ڈاکٹر|DaakTar|ডাক্তার
+مریض|mariiz|রোগী
+وکیل|vakiil|উকিল
+تاجر|taajir|ব্যবসায়ী
+مزدور|mazduur|শ্রমিক
+کسان|kisaan|কৃষক
+درزی|darzii|দর্জি
+نائی|naa'ii|নাপিত
+باورچی|baavarchii|বাবুর্চি
+ڈرائیور|Draa'iivar|ড্রাইভার
+نوکری|naukrii|চাকরি (স্ত্রী)
+کام|kaam|কাজ
+تنخواہ|tanxaah|বেতন (স্ত্রী)
+چھٹی|chhuTTii|ছুটি (স্ত্রী)
+سبق|sabaq|পাঠ
+سوال|savaal|প্রশ্ন
+جواب|javaab|উত্তর
+امتحان|imtihaan|পরীক্ষা
+نتیجہ|natiijaa|ফলাফল
+قلم|qalam|কলম
+کتاب|kitaab|বই (স্ত্রী)
+لغت|luGat|অভিধান (স্ত্রী)
+لفظ|lafz|শব্দ
+جملہ|jumlaa|বাক্য
+معنی|maanii|অর্থ
+تعلیم|taaliim|শিক্ষা (স্ত্রী)
+تجارت|tijaarat|ব্যবসা (স্ত্রী)
+کاروبار|kaarobaar|কারবার
+
+## দ্বীনি পরিভাষা
+@v
+ایمان|iimaan|ঈমান
+نماز|namaaz|নামাজ (স্ত্রী)
+روزہ|rozaa|রোজা
+زکوٰۃ|zakaat|জাকাত (স্ত্রী)
+حج|haj|হজ
+وضو|vuzuu|ওজু
+اذان|azaan|আজান (স্ত্রী)
+قرآن|quraan|কুরআন
+حدیث|hadiis|হাদিস (স্ত্রী)
+سنت|sunnat|সুন্নত (স্ত্রী)
+فرض|farz|ফরজ
+رسول|rasuul|রাসুল
+پیغمبر|paiGambar|পয়গম্বর
+فرشتہ|farishtaa|ফেরেশতা
+جنت|jannat|জান্নাত (স্ত্রী)
+جہنم|jahannam|জাহান্নাম
+آخرت|aaxirat|আখিরাত (স্ত্রী)
+گناہ|gunaah|গুনাহ
+ثواب|savaab|সওয়াব
+توبہ|taubaa|তওবা (স্ত্রী)
+دعا|duaa|দোয়া (স্ত্রী)
+صبر|sabr|ধৈর্য
+شکر|shukr|শুকরিয়া
+رحمت|rahmat|রহমত (স্ত্রী)
+
+## বিশেষণ ও বিপরীত শব্দ
+@o
+اچھا|achchhaa|ভালো|برا|buraa|খারাপ
+بڑا|baRaa|বড়|چھوٹا|chhoTaa|ছোট
+لمبا|lambaa|লম্বা|ناٹا|naaTaa|বেঁটে
+نیا|nayaa|নতুন|پرانا|puraanaa|পুরোনো
+گرم|garm|গরম|ٹھنڈا|ThanDaa|ঠান্ডা
+آسان|aasaan|সহজ|مشکل|mushkil|কঠিন
+سچا|sachchaa|সত্যবাদী|جھوٹا|jhuuTaa|মিথ্যাবাদী
+امیر|amiir|ধনী|غریب|Gariib|গরিব
+خوش|xush|খুশি|اداس|udaas|বিষণ্ন
+تیز|tez|দ্রুত, ধারালো|آہستہ|aahistaa|ধীরে
+صاف|saaf|পরিষ্কার|گندا|gandaa|নোংরা
+بھاری|bhaarii|ভারী|ہلکا|halkaa|হালকা
+مہنگا|mehngaa|দামি|سستا|sastaa|সস্তা
+موٹا|moTaa|মোটা|پتلا|patlaa|পাতলা, চিকন
+میٹھا|miiThaa|মিষ্টি|کڑوا|kaRvaa|তেতো
+سخت|saxt|শক্ত|نرم|narm|নরম
+خشک|xushk|শুকনো|گیلا|giilaa|ভেজা
+روشن|raushan|উজ্জ্বল|تاریک|taariik|অন্ধকার
+مضبوط|mazbuut|মজবুত|کمزور|kamzor|দুর্বল
+عقل مند|aql mand|বুদ্ধিমান|بے وقوف|be vaquuf|বোকা
+پہلا|pehlaa|প্রথম|آخری|aaxirii|শেষ
+صحیح|sahiih|সঠিক|غلط|Galat|ভুল
+زندہ|zindaa|জীবিত|مردہ|murdaa|মৃত
+خالی|xaalii|খালি|بھرا|bharaa|ভরা
+
+### রং
+@v
+سفید|safed|সাদা
+کالا|kaalaa|কালো
+لال / سرخ|laal / surx|লাল
+سبز / ہرا|sabz / haraa|সবুজ
+نیلا|niilaa|নীল
+پیلا|piilaa|হলুদ
+گلابی|gulaabii|গোলাপি
+بھورا|bhuuraa|বাদামি
+نارنجی|naaranjii|কমলা
+جامنی|jaamnii|বেগুনি
+
+## ক্রিয়ার ভাণ্ডার
+প্রতিটি ক্রিয়ার মূল রূপ, অতীত (পুং একবচন) ও ভদ্র আদেশ দেওয়া আছে। **নে** কলামে ✓ থাকলে অতীতে কর্তার পরে نے বসে।
+@t ক্রিয়া|অর্থ|অতীত|আপনি-আদেশ|নে
+کرنا {karnaa}|করা|کیا {kiyaa}|کریں {kareN}|✓
+جانا {jaanaa}|যাওয়া|گیا {gayaa}|جائیں {jaa'eN}|–
+آنا {aanaa}|আসা|آیا {aayaa}|آئیں {aa'eN}|–
+کھانا {khaanaa}|খাওয়া|کھایا {khaayaa}|کھائیں {khaa'eN}|✓
+پینا {piinaa}|পান করা|پیا {piyaa}|پییں {piyeN}|✓
+سونا {sonaa}|ঘুমানো|سویا {soyaa}|سوئیں {so'eN}|–
+اٹھنا {uThnaa}|ওঠা|اٹھا {uThaa}|اٹھیں {uTheN}|–
+بیٹھنا {baiThnaa}|বসা|بیٹھا {baiThaa}|بیٹھیں {baiTheN}|–
+چلنا {chalnaa}|চলা|چلا {chalaa}|چلیں {chaleN}|–
+دوڑنا {dauRnaa}|দৌড়ানো|دوڑا {dauRaa}|دوڑیں {dauReN}|–
+رکنا {ruknaa}|থামা|رکا {rukaa}|رکیں {rukeN}|–
+پڑھنا {paRhnaa}|পড়া|پڑھا {paRhaa}|پڑھیں {paRheN}|✓
+لکھنا {likhnaa}|লেখা|لکھا {likhaa}|لکھیں {likheN}|✓
+بولنا {bolnaa}|বলা, কথা বলা|بولا {bolaa}|بولیں {boleN}|–
+کہنا {kehnaa}|বলা (কাউকে)|کہا {kahaa}|کہیں {kaheN}|✓
+سننا {sunnaa}|শোনা|سنا {sunaa}|سنیں {suneN}|✓
+دیکھنا {dekhnaa}|দেখা|دیکھا {dekhaa}|دیکھیں {dekheN}|✓
+پوچھنا {puuchhnaa}|জিজ্ঞেস করা|پوچھا {puuchhaa}|پوچھیں {puuchheN}|✓
+سمجھنا {samajhnaa}|বোঝা|سمجھا {samjhaa}|سمجھیں {samjheN}|±
+سیکھنا {siikhnaa}|শেখা|سیکھا {siikhaa}|سیکھیں {siikheN}|✓
+جاننا {jaannaa}|জানা|جانا {jaanaa}|جانیں {jaaneN}|✓
+سوچنا {sochnaa}|ভাবা|سوچا {sochaa}|سوچیں {socheN}|✓
+بھولنا {bhuulnaa}|ভোলা|بھولا {bhuulaa}|بھولیں {bhuuleN}|–
+دینا {denaa}|দেওয়া|دیا {diyaa}|دیں {deN}|✓
+لینا {lenaa}|নেওয়া|لیا {liyaa}|لیں {leN}|✓
+لانا {laanaa}|আনা|لایا {laayaa}|لائیں {laa'eN}|–
+بھیجنا {bhejnaa}|পাঠানো|بھیجا {bhejaa}|بھیجیں {bhejeN}|✓
+رکھنا {rakhnaa}|রাখা|رکھا {rakhaa}|رکھیں {rakheN}|✓
+خریدنا {xariidnaa}|কেনা|خریدا {xariidaa}|خریدیں {xariideN}|✓
+بیچنا {bechnaa}|বেচা|بیچا {bechaa}|بیچیں {becheN}|✓
+کھولنا {kholnaa}|খোলা|کھولا {kholaa}|کھولیں {kholeN}|✓
+بند کرنا {band karnaa}|বন্ধ করা|بند کیا {band kiyaa}|بند کریں {band kareN}|✓
+بنانا {banaanaa}|বানানো|بنایا {banaayaa}|بنائیں {banaa'eN}|✓
+پکانا {pakaanaa}|রান্না করা|پکایا {pakaayaa}|پکائیں {pakaa'eN}|✓
+دھونا {dhonaa}|ধোয়া|دھویا {dhoyaa}|دھوئیں {dho'eN}|✓
+پہننا {pehennaa}|পরা (কাপড়)|پہنا {pehnaa}|پہنیں {pehneN}|✓
+ملنا {milnaa}|দেখা হওয়া, পাওয়া|ملا {milaa}|ملیں {mileN}|–
+رہنا {rehnaa}|থাকা|رہا {rahaa}|رہیں {raheN}|–
+ہنسنا {haNsnaa}|হাসা|ہنسا {haNsaa}|ہنسیں {haNseN}|–
+رونا {ronaa}|কাঁদা|رویا {royaa}|روئیں {ro'eN}|–
+ڈرنا {Darnaa}|ভয় পাওয়া|ڈرا {Daraa}|ڈریں {DareN}|–
+مرنا {marnaa}|মরা|مرا {maraa}|مریں {mareN}|–
+جیتنا {jiitnaa}|জেতা|جیتا {jiitaa}|جیتیں {jiiteN}|±
+ہارنا {haarnaa}|হারা|ہارا {haaraa}|ہاریں {haareN}|±
+توڑنا {toRnaa}|ভাঙা|توڑا {toRaa}|توڑیں {toReN}|✓
+ڈھونڈنا {DhuuNDnaa}|খোঁজা|ڈھونڈا {DhuuNDaa}|ڈھونڈیں {DhuuNDeN}|✓
+بلانا {bulaanaa}|ডাকা|بلایا {bulaayaa}|بلائیں {bulaa'eN}|✓
+کھیلنا {khelnaa}|খেলা|کھیلا {khelaa}|کھیلیں {kheleN}|±
+
+± মানে দুই রকমই ব্যবহার দেখা যায়।
+### বিশেষ্য + কর্‌না: শত ক্রিয়া এক সূত্রে
+! সূত্র: বিশেষ্য + کرنا {karnaa}। এই একটি কৌশলে শত শত ক্রিয়া বানানো যায়।
+@v
+کام کرنا|kaam karnaa|কাজ করা
+بات کرنا|baat karnaa|কথা বলা
+مدد کرنا|madad karnaa|সাহায্য করা
+کوشش کرنا|koshish karnaa|চেষ্টা করা
+شروع کرنا|shuruu karnaa|শুরু করা
+ختم کرنا|xatm karnaa|শেষ করা
+انتظار کرنا|intizaar karnaa|অপেক্ষা করা
+معاف کرنا|maaf karnaa|মাফ করা
+پسند کرنا|pasand karnaa|পছন্দ করা
+یاد کرنا|yaad karnaa|মুখস্থ/স্মরণ করা
+صاف کرنا|saaf karnaa|পরিষ্কার করা
+فون کرنا|fon karnaa|ফোন করা
+محبت کرنا|muhabbat karnaa|ভালোবাসা
+وعدہ کرنا|vaadaa karnaa|প্রতিশ্রুতি দেওয়া
+
+## বাংলা–উর্দু মিল ও অমিল
+### অর্থ প্রায় একই
+এই শব্দগুলো আপনি আগে থেকেই জানেন, শুধু উচ্চারণ ঠিক করে নিন।
+@v
+قلم|qalam|কলম
+دنیا|duniyaa|দুনিয়া (স্ত্রী)
+خبر|xabar|খবর (স্ত্রী)
+آواز|aavaaz|আওয়াজ (স্ত্রী)
+حساب|hisaab|হিসাব
+قانون|qaanuun|কানুন, আইন
+عدالت|adaalat|আদালত (স্ত্রী)
+زمین|zamiin|জমিন, জমি (স্ত্রী)
+رنگ|rang|রং
+نرم|narm|নরম
+کم|kam|কম
+جواب|javaab|জবাব
+
+### সাবধান: শুনতে এক, অর্থ আলাদা
+@t উর্দু|উচ্চারণ|উর্দুতে অর্থ|বাংলায় যা মনে হয়
+راگ|{raag}|সংগীতের সুর|রাগ (ক্রোধ)। ক্রোধ = غصہ {Gussaa}
+بال|{baal}|চুল|বাল (অশ্লীল)। উর্দুতে সম্পূর্ণ স্বাভাবিক শব্দ
+چال|{chaal}|চলন, কৌশল|চাল (চাউল)। চাউল = چاول {chaaval}
+آنا|{aanaa}|আসা|আনা। আনা = لانا {laanaa}
+سونا|{sonaa}|ঘুমানো, আবার স্বর্ণও|শুধু সোনা
+نانا|{naanaa}|মায়ের বাবা|নানা (বিভিন্ন)। বিভিন্ন = مختلف {muxtalif}
+کھانا|{khaanaa}|খাবার, খাওয়া|খানা (ডোবা)
